@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-09T06:22:56.851305+00:00",
+ "updated": "2026-12-10T03:49:41.083158+00:00",
  "quotes": {
   "ALM": {
-   "price": 7.25,
-   "prev": 7.09499979019165,
+   "price": 7.74,
+   "prev": 7.25,
    "currency": "USD"
   },
   "MOLY.TO": {
-   "price": 1.25,
-   "prev": 1.1699999570846558,
+   "price": 1.26,
+   "prev": 1.25,
    "currency": "CAD"
   },
   "SCD.V": {
-   "price": 0.123,
-   "prev": 0.14000000059604645,
+   "price": 0.125,
+   "prev": 0.12250000238418579,
    "currency": "CAD"
   },
   "PLSR.V": {
    "price": 0.9,
-   "prev": 0.9200000166893005,
+   "prev": 0.8999999761581421,
    "currency": "CAD"
   },
   "MOON.V": {
-   "price": 3.7,
-   "prev": 3.799999952316284,
+   "price": 3.79,
+   "prev": 3.700000047683716,
    "currency": "CAD"
   },
   "HURA.TO": {
    "price": 36.49,
-   "prev": 36.45000076293945,
+   "prev": 35.93000030517578,
    "currency": "CAD"
   },
   "ANDC.V": {
-   "price": 0.82,
-   "prev": 0.8700000047683716,
+   "price": 0.86,
+   "prev": 0.8199999928474426,
    "currency": "CAD"
   },
   "ALM.V": {
@@ -42,6 +42,6 @@
    "currency": "CAD"
   }
  },
- "usdcad": 1.4245,
- "spx": 7257.08
+ "usdcad": 1.4296,
+ "spx": 7258.07
 }
