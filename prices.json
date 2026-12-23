@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T19:45:11.108910+00:00",
+ "updated": "2026-12-23T00:03:30.743894+00:00",
  "quotes": {
   "ALM": {
-   "price": 8.285,
+   "price": 8.35,
    "prev": 8.300000190734863,
    "currency": "USD"
   },
@@ -17,7 +17,7 @@
    "currency": "CAD"
   },
   "PLSR.V": {
-   "price": 0.73,
+   "price": 0.735,
    "prev": 0.7649999856948853,
    "currency": "CAD"
   },
@@ -32,7 +32,7 @@
    "currency": "CAD"
   },
   "ANDC.V": {
-   "price": 0.78,
+   "price": 0.775,
    "prev": 0.7799999713897705,
    "currency": "CAD"
   },
@@ -42,6 +42,6 @@
    "currency": "CAD"
   }
  },
- "usdcad": 1.435,
- "spx": 7308.0
+ "usdcad": 1.4344,
+ "spx": 7318.07
 }
